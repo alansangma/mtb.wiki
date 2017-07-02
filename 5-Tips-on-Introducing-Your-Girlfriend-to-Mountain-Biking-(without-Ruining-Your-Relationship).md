@@ -1,6 +1,6 @@
 ## Introduction
 
-A mountain biking GF or wife who shreds is rad!  But if you're lady-tiger doesn't ride but wants to try, here are five steps to make that first ride a good one.
+A mountain biking GF or wife who shreds is rad!  But if you're lady-tiger doesn't ride and wants to try, here are five steps to make her first ride a good one.
 
 
 ## 1. Know Before You Go
