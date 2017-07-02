@@ -6,7 +6,7 @@ A mountain biking GF or wife who shreds is rad!  But if you're lady-tiger doesn'
 ## 1. Know Before You Go
 By trying mountain biking, your girlfriend (or wife) is already taking a risk and will likely be nervous.  So don't add to that by getting lost or having to check a map all the time.
 
-Either take her to trails you know well, or use this as an opportunity to scout out trails that she might enjoy.
+Either take her to trails you know well, or use this as an opportunity to scout out trails beforehand that she might enjoy.
 
 By knowing the trails beforehand, you'll know better which trails match her experience, and you'll be able to tell her what's around the corner.
 
