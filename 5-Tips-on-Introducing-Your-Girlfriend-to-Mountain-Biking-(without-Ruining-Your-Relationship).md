@@ -8,7 +8,7 @@ By trying mountain biking, your girlfriend (or wife) is already taking a risk an
 
 Either take her to trails you know well, or use this as an opportunity to scout for trails that she might enjoy.
 
-By knowing the trails beforehand, you'll know better which trails match her experience, and you'll be able to tell her what's around the corner.
+By knowing the trails beforehand, you'll know better which trails to hit which to avoid, and you'll be able to tell her what's around the corner.
 
 ## 2. Teach Before.  Cue During.
 Teaching your GF mountain biking skills on the trail is like teaching someone to swim in the water.  So do your teaching BEFORE you're on the trail.
