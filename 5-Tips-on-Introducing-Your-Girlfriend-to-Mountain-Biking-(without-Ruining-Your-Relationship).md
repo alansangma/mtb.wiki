@@ -1,17 +1,21 @@
 ## Introduction
 
-A mountain biking GF or wife who shreds is rad!  But if you're lady-tiger doesn't ride and wants to try, here are five steps to make her first ride a good one.
+A mountain biking GF who shreds is rad!  But if you're lady doesn't ride and wants to try, here are five steps to make her first ride a good one.
+
+As a note, this can apply to any significant other.  I'm just talking about GFs because that's what I got...and she's rad.
 
 
-## 1. Know Before You Go
-By trying mountain biking, your girlfriend (or wife) is already taking a risk and will likely be nervous.  So don't add to that by getting lost or having to check a map all the time.
+## 1. Be Prepared
+By trying mountain biking, your girlfriend is already taking a risk and will likely be nervous.  So don't add to that by being unprepared.
 
-Either take her to trails you know well, or use this as an opportunity to scout for trails that she might enjoy.
+Take her to trails you know well, or use this as an opportunity to scout out trails beforehand that she might enjoy.  By knowing the trails, you'll know which ones to hit and which ones to avoid, and you'll be able to tell her what's around the corner.
 
-By knowing the trails beforehand, you'll know better which trails to hit and which to avoid, and you'll be able to tell her what's around the corner.
+Gear.  If you don't already carry the gear to fix your bike, plan to carry the gear to fix **her** bike.  Don't let her mountain bike ride turn into a mountain bike push.  That's called "hiking".
+
+Nutrition.  Make sure you have enough water and snacks...maybe more than you normally carry.  A bonking or thirsty girlfriend is a grumpy one.  At least mine is.  If she gets hungry, I just throw her a snack and avoid eye contact.
 
 ## 2. Teach Before.  Cue During.
-Teaching your GF mountain biking skills on the trail is like teaching someone to swim in the water.  So do your teaching **before** you're on the trail.
+Trying to teach your GF mountain biking fundamentals on the trail is like trying to teach someone to swim in the ocean.  So do your teaching **before** you're on the trail.
 
 Once you're on the trail, you can use quick cues to **remind** her of what she already learned.  This'll help her take the information in her head and turn it into muscle memory...it'll also keep her from hating you.
 
@@ -19,19 +23,19 @@ Concentrate on two or three fundamentals.  Note, I am saying **two or three**.  
 
 If it's her very first time on a mountain bike, you'll probably want to concentrate on descending.  While climbing has its own set of challenges, it's mostly on the descents when a new mountain biker feels in danger...and well, **is** in danger.
 
-So, find a safe place in the parking lot (or better yet on a grassy slope) and teach her about dropping her heels and staying light on the handlebars.
+So, find a safe place in the parking lot (or better yet on a grassy slope) and teach her about dropping her heels, staying behind the bike while breaking, and being light on the handlebars.
 
-Once you're on the trail, you can use cues like "heels down" or "light hands".
+Then, when you're on the trail, you can use cues like "heels down" or "light hands".
 
 
-## 3. Be Prepared
-Be prepared mechanically, nutritionally, and mentally.
+## 3. Be Supportive
+Remember that you've been doing this a while.  What may feel slow to you may be at the edge for her.  So avoid whizzing by or leaving her in the dust for long stretches.  If she feels pressured by having you behind her, ride in front at a moderate distance and find regular spots to pull off the trail and check in with her.
 
-The Mechanical.  If you don't already carry the gear to fix your bike, plan to carry the gear to fix **her** bike.  Don't let her mountain bike ride turn into a mountain bike push.  That's called "hiking".
+Be supportive by recognizing small successes.  Just like when you see your buddy rail a turn a little smoother, recognize when she goes through a rough section with a little more control.
 
-The Nutritional.  Make sure you have enough water and snacks...maybe more than you normally carry.  A bonking girlfriend is a grumpy one.  At least mine is.  If she's hungry, I just throw her a bar and avoid eye contact.
+Be willing to be repetitive.  It can be good for her to ride the same trail a bunch of times.  Knowing what's coming can help her build confidence on the trail.  And this makes it easier for her to apply fundamentals.
 
-The Mental.  Know going into this that you're not gonna whip the sickest or Strava the quickest.  Don't worry about the bros who're lookin' all judge-y.  I mean, your GF is on the trail with you...how cool is that?!
+High-five, girl friend!
 
 ## 4. Make It Good for Her
 Remember, mountain biking with your GF is spending time with your GF.  So, unless she is just super into you to making it all about **you** having fun, use good judgement and treat it kind of like a date.  An awesome, muddy, pine-smelling date.
@@ -41,7 +45,7 @@ Also, consider how much it'd suck if you do something stupid, get hurt, and make
 ## 5. Make It Good for You
 Going slower can be just as fun as going fast.  This sounds like craziness, but you'd be surprised how many pump-and-jump chances you miss when you're going freeway speed.  Take the opportunity to enjoy the trails at a different speed.
 
-You can also use this is a chance to get smoother at slower speeds.  It's good to use momentum to flow through rough sections, but when's the last time you made yourself slow down and still be smooth?
+You can also use this to get smoother at slower speeds.  It's good to use momentum to flow through rough sections, but when's the last time you made yourself slow down and still be smooth?
 
 ## Conclusion
 So, just like anything you do with your GF, there are different things to think about than when you're with your bros.  Embrace that, and it'll pay off.
