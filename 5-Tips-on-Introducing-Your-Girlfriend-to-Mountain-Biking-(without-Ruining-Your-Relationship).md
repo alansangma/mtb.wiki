@@ -17,7 +17,7 @@ Once you're on the trail, you can use quick cues to **remind** her of what she a
 
 Concentrate on two or three fundamentals.  Note, I am saying **two or three**.  On the trail, she'll rightfully be concentrating on not dying, so don't ask her to think about too much else.
 
-If it's her very first time on a mountain bike, you'll probably want to concentrate descending.  While climbing has its own set of challenges, it's mostly on the descents when a new mountain biker feels in danger...and well, **is** in danger.
+If it's her very first time on a mountain bike, you'll probably want to concentrate on descending.  While climbing has its own set of challenges, it's mostly on the descents when a new mountain biker feels in danger...and well, **is** in danger.
 
 So, find a safe place in the parking lot (or better yet on a grassy slope) and teach her about dropping her heels and staying light on the handlebars.
 
