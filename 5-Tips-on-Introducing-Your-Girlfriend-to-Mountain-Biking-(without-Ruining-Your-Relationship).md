@@ -38,9 +38,11 @@ Be willing to be repetitive.  It can be good for her to ride the same trail a bu
 High-five, girl friend!
 
 ## 4. Make It Good for Her
-Remember, mountain biking with your GF is spending time with your GF.  So, unless she is just super into you to making it all about **you** having fun, use good judgement and treat it kind of like a date.  An awesome, muddy, pine-smelling date.
+Remember, mountain biking with your GF is spending time with your GF.  Treat this kind of like a first date.  An awesome, muddy, pine-smelling first date.
 
-Also, consider how much it'd suck if you do something stupid, get hurt, and make her deal with that on the trail.
+This means you're probably not gonna whip the sickest or Strava the quickest, but consider how much it'd suck if you do something stupid, get hurt, and make her deal with that on the trail.
+
+Bonus tip: post-ride beer and tacos.
 
 ## 5. Make It Good for You
 Going slower can be just as fun as going fast.  This sounds like craziness, but you'd be surprised how many pump-and-jump chances you miss when you're going freeway speed.  Take the opportunity to enjoy the trails at a different speed.
