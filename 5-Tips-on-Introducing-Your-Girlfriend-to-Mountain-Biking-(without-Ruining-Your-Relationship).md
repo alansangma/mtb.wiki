@@ -31,7 +31,7 @@ Then, when you're on the trail, you can use cues like "heels down" or "light han
 ## 3. Be Supportive
 Remember that you've been doing this a while.  What may feel slow to you may be at the edge for her.  So avoid whizzing by or leaving her in the dust for long stretches.  If she feels pressured by having you behind her, ride in front at a moderate distance and find regular spots to pull off the trail and check in with her.
 
-Be supportive by recognizing small successes.  Just like when you see your buddy rail a turn a little smoother, recognize when she goes through a rough section with a little more control.
+Recognize small successes.  Just like when you see your buddy rail a turn a little smoother, recognize when she goes through a rough section with a little more control.
 
 Be willing to be repetitive.  It can be good for her to ride the same trail a bunch of times.  Knowing what's coming can help her build confidence on the trail.  And this makes it easier for her to apply fundamentals.
 
@@ -45,9 +45,19 @@ This means you're probably not gonna whip the sickest or Strava the quickest, bu
 Bonus tip: post-ride beer and tacos.
 
 ## 5. Make It Good for You
-Going slower can be just as fun as going fast.  This sounds like craziness, but you'd be surprised how many pump-and-jump chances you miss when you're going freeway speed.  Take the opportunity to enjoy the trails at a different speed.
+Going slower can be just as fun as going fast.  This sounds like craziness, but you'd be surprised how many pump-and-jump chances you miss when you're going freeway speed.  This is an opportunity to enjoy the trails at a different speed.
 
-You can also use this to get smoother at slower speeds.  It's good to use momentum to flow through rough sections, but when's the last time you made yourself slow down and still be smooth?
+You can also use this to get smoother at slower speeds.  We normally use momentum to flow through rough sections, but when's the last time you made yourself slow down and still ride smooth?
+
+## Summary
+So to sum up:
+
+1. Be prepared
+1. Teach before and Cue During
+1. Be supportive
+2. Make it good for her
+3. Make it good for you
+
 
 ## Conclusion
 So, just like anything you do with your GF, there are different things to think about than when you're with your bros.  Embrace that, and it'll pay off.
