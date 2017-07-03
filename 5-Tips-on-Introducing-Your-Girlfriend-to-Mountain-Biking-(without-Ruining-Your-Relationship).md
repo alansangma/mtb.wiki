@@ -14,7 +14,17 @@ Gear.  If you don't already carry the gear to fix your bike, plan to carry the g
 
 Nutrition.  Make sure you have enough water and snacks...maybe more than you normally carry.  A bonking or thirsty girlfriend is a grumpy one.  At least mine is.  If she gets hungry, I just throw her a snack and avoid eye contact.
 
-## 2. Teach Before.  Cue During.
+
+## 2. Be Supportive
+Remember that you've been doing this a while.  What may feel slow to you may be at the edge for her.  So avoid whizzing by or leaving her in the dust for long stretches.  If she feels pressured by having you behind her, ride in front at a moderate distance and find regular spots to pull off the trail and check in with her.
+
+Recognize small successes.  Just like when you see your buddy rail a turn a little smoother, recognize when she goes through a rough section with a little more control.
+
+Be willing to be repetitive.  It can be good for her to ride the same trail a bunch of times.  Knowing what's coming can help her build confidence on the trail.  And this makes it easier for her to apply fundamentals.
+
+High-five, girl friend!
+
+## 3. Teach Before.  Cue During.
 Trying to teach your GF mountain biking fundamentals on the trail is like trying to teach someone to swim in the ocean.  So do your teaching **before** you're on the trail.
 
 Once you're on the trail, you can use quick cues to **remind** her of what she already learned.  This'll help her take the information in her head and turn it into muscle memory...it'll also keep her from hating you.
@@ -26,16 +36,6 @@ If it's her very first time on a mountain bike, you'll probably want to concentr
 So, find a safe place in the parking lot (or better yet on a grassy slope) and teach her about dropping her heels, staying behind the bike while breaking, and being light on the handlebars.
 
 Then, when you're on the trail, you can use cues like "heels down" or "light hands".
-
-
-## 3. Be Supportive
-Remember that you've been doing this a while.  What may feel slow to you may be at the edge for her.  So avoid whizzing by or leaving her in the dust for long stretches.  If she feels pressured by having you behind her, ride in front at a moderate distance and find regular spots to pull off the trail and check in with her.
-
-Recognize small successes.  Just like when you see your buddy rail a turn a little smoother, recognize when she goes through a rough section with a little more control.
-
-Be willing to be repetitive.  It can be good for her to ride the same trail a bunch of times.  Knowing what's coming can help her build confidence on the trail.  And this makes it easier for her to apply fundamentals.
-
-High-five, girl friend!
 
 ## 4. Make It Good for Her
 Remember, mountain biking with your GF is spending time with your GF.  Treat this kind of like a first date.  An awesome, muddy, pine-smelling first date.
@@ -53,8 +53,8 @@ You can also use this to get smoother at slower speeds.  We normally use momentu
 So to sum up:
 
 1. Be prepared
+2. Be supportive
 1. Teach before and Cue During
-1. Be supportive
 2. Make it good for her
 3. Make it good for you
 
