@@ -1,6 +1,6 @@
 ## Introduction
 
-A GF who mountain bikes is rad!  So if your lady who wants to try it out, here are five tips for making her first day on the trails a good one.
+A GF who mountain bikes is rad!  So if your lady wants to try it out, here are five tips for making her first day on the trails a good one.
 
 As a note, this can apply to any significant other.  I'm just talking about a GF here because that's my experience.  And my GF is rad.
 
