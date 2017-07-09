@@ -12,7 +12,7 @@ Take her to trails you know.  You'll know which trails to hit and which ones to 
 
 Lean towards trails that have good payoff without a ton of effort.  A 1200ft fire-road climb followed by a rutted out descent is probably not gonna get her to love mountain biking.
 
-I hope I can skip over the general advice to take tools, food, and water.  If you don't already handle this on your own rides, now's a great time to start.
+I hope I can skip over the general advice to take tools, food, and water.  If you don't already handle this on your own rides, hey! now's a great time to start.
 
 
 ## 2. Be Supportive
@@ -25,18 +25,20 @@ Try leading the way at a safe distance.  This allows you to model positioning an
 Be willing to be repetitive.  It can be good for her to ride the same trail a bunch of times.  Knowing what's coming can help her build confidence.  And this will make it easier for her to apply fundamentals.  This leads us to the next tip.
 
 ## 3. Teach Before.  Cue During.
-Trying to teach your GF mountain biking fundamentals on the trail is like trying to teach someone to swim in the ocean.  So do your teaching **before** you're on the trail.
+If you can find her something like a half-day lesson, do that.  The investment is worth it.  And keep an eye-out for women-specific clinics.  There are increasingly more groups and bike companies offering them, and some are pretty cheap or even free!
+
+If you're gonna be your GF's coach, first off, I wish you well.  Know that trying to teach your GF mountain biking skills on the trail is like trying to teach someone to swim in the ocean.  So do any teaching **before** you're on the trail.
 
 Concentrate on no more than three fundamental skills.  On the trail, she'll probably be concentrating on not dying, so don't ask her to think about too much else.
 
-Find a safe place in the parking lot or, better yet, on a grassy slope, and teach her about dropping her heels, staying behind the bike while braking, and being light on her hands.
+Find a safe place in the parking lot or, better yet, on a grassy slope, and coach her on dropping her heels, staying behind the bike while braking, and being light on her hands.
 
 Then you can use quick cues like "heels down", "butt back", and "light hands".
 
-She'll be a ripper in no time!  Or at least she won't punch you in the throat.
+She'll be riding smooth in no time!  Or she'll at least not be punching you in the throat.
 
 ## 4. Make It Good for You
-Going slower can be just as fun as going fast.  This sounds like crazy talk, but you'd be surprised how many pump-and-jump chances you miss when you're going freeway speed.  This is an opportunity to enjoy the trails at a different speed.
+Going slower can be just as fun as going fast.  This sounds like crazy talk, but you'd be surprised how many pump-and-jump chances you miss when you're going freeway speed.  Consider this an opportunity to enjoy the trails at a different speed.
 
 You can also use this to get smoother.  We normally use momentum to flow through rough sections, but when's the last time you made yourself slow down and still be smooth?
 
