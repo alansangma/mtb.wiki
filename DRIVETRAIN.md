@@ -8,21 +8,23 @@ Let me show what I mean.
 
 Let's start by rolling that drive-side pedal around to about 9 o'clock.
 
-Push that derailleur cage forward.  If you have a cage lock like me, engage it, otherwise just hold it the ol' fashion way.  Guide the chain off the chainring and around the pedal. 
+Push that derailleur cage forward to gain some slack.  If you have a cage lock, engage it, otherwise just hold it the ol' fashion way.  Guide the chain off the chainring and around the pedal. 
 
 Now the chain is off the chain ring and loose enough to let us get to all the fiddly bits.
 
-Lookit that...like a thrift store turtleneck.
+~~~Lookit that...like a thrift store turtleneck.~~~
+
+Lookit that...gansta...!
 
 Now we can get to cleaning.
 
 Spray it all down with water.
 
-Here's a pro tip: hang your hose on your pedal for easy access and to look cool. 
+Here's a pro tip: hang your hose on your pedal for easy access but mostly for style points. 
 
-Now, get your special bike-specific cleaner and spray it all down. 
+Now, get your special, bike-specific cleaner and spray it all down. 
 
-For a scrubber use one that has a handle and bristles.  Hold the handle side.
+I use this Park Tool scrubber guy, but any relatively clean scrubber will do.
 
 Now I start with the jockey wheels because they are the poop reservoirs of your drivetrain.  Scrub both sides like you ain't got nothin' better to do.
 
