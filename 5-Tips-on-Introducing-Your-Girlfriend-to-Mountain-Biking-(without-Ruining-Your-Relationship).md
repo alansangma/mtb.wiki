@@ -47,7 +47,7 @@ Remember, mountain biking with your GF is spending time with your GF.  So treat 
 
 Keep an eye out for good photo ops and help her share her adventure with a couple hundred of her closest friends.
 
-This means you're probably not gonna whip the sickest or Strava the quickest, but remember that **you're** the lead here and risking injury here would be dumb.
+This means you're probably not gonna whip the sickest or Strava the quickest, but remember that **you're** the lead here and risking injury here would be dumb.	
 
 In any case, consider that your lady is out on the trail with you.  How cool is that?
 
